@@ -1,0 +1,9 @@
+# License
+
+## Model: APACHE LICENSE, VERSION 2.0 <a href="#apache-license-version-20" id="apache-license-version-20"></a>
+
+[https://www.apache.org/licenses/LICENSE-2.0](https://www.apache.org/licenses/LICENSE-2.0)
+
+## Dataset: CC BY-SA
+
+[https://creativecommons.org/licenses/by-sa/3.0/th/](https://creativecommons.org/licenses/by-sa/3.0/th/)
